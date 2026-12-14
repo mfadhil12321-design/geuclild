@@ -1,0 +1,51 @@
+PETUNJUK MENJALANKAN GEOMETRY QUEST
+
+Isi paket:
+1. geometry_quest.py       : program utama game.
+2. PETUNJUK_GEOMETRY_QUEST.txt : petunjuk instalasi dan penggunaan.
+
+A. Persiapan
+- Pastikan Python sudah terpasang.
+- Buka Visual Studio Code.
+- Buat/buka folder proyek, lalu salin geometry_quest.py ke folder tersebut.
+
+B. Instalasi pustaka
+Buka Terminal di VS Code (Terminal > New Terminal), lalu jalankan:
+
+    python -m pip install streamlit matplotlib numpy
+
+Jika perintah python tidak dikenali di Windows, coba:
+
+    py -m pip install streamlit matplotlib numpy
+
+C. Menjalankan game
+Masuk ke folder yang berisi file geometry_quest.py, kemudian jalankan:
+
+    python -m streamlit run geometry_quest.py
+
+Browser akan terbuka menampilkan Geometry Quest. Jika tidak terbuka otomatis,
+salin alamat lokal yang muncul di terminal (biasanya http://localhost:8501)
+ke browser.
+
+D. Cara bermain
+1. Isi nama pemain pada panel kiri.
+2. Pilih misi yang sudah terbuka.
+3. Amati koordinat bangun awal dan instruksi.
+4. Hitung koordinat bayangan A', B', dan C'.
+5. Masukkan koordinat x dan y untuk setiap titik.
+6. Tekan "Periksa jawaban".
+7. Buka bagian pembahasan jika ingin melihat rumus dan hasil yang benar.
+8. Selesaikan misi untuk membuka misi berikutnya.
+
+E. Materi dan aturan misi
+- Misi 1: Translasi dengan vektor (2, 1).
+- Misi 2: Refleksi terhadap sumbu-Y.
+- Misi 3: Rotasi 90 derajat berlawanan arah jarum jam, pusat O(0,0).
+- Misi 4: Dilatasi faktor skala 2, pusat O(0,0).
+- Misi 5: Komposisi translasi (1,0), kemudian rotasi 90 derajat berlawanan arah jarum jam.
+
+Catatan:
+- Game ini menggunakan koordinat bilangan bulat untuk misi bawaan.
+- Skor disimpan sementara selama sesi aplikasi berjalan. Jika aplikasi dimulai ulang,
+  skor permainan akan kembali ke awal.
+- Untuk menghentikan aplikasi, tekan Ctrl+C pada terminal tempat Streamlit berjalan.
